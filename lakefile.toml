@@ -1,0 +1,77 @@
+name = "fourrunexact"
+version = "1.0.0"
+defaultTargets = ["Challenge", "Solution", "Audit"]
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.36.0"
+
+[[lean_lib]]
+name = "Audit"
+
+[[lean_lib]]
+name = "Bounds"
+
+[[lean_lib]]
+name = "Bridge"
+
+[[lean_lib]]
+name = "Capacity"
+
+[[lean_lib]]
+name = "Challenge"
+
+[[lean_lib]]
+name = "Complete"
+
+[[lean_lib]]
+name = "Construct"
+
+[[lean_lib]]
+name = "Exact"
+
+[[lean_lib]]
+name = "Four"
+
+[[lean_lib]]
+name = "Geometry"
+
+[[lean_lib]]
+name = "Model"
+
+[[lean_lib]]
+name = "Near"
+
+[[lean_lib]]
+name = "Necessary"
+
+[[lean_lib]]
+name = "Numeric"
+
+[[lean_lib]]
+name = "Obstruction"
+
+[[lean_lib]]
+name = "OddMachines"
+
+[[lean_lib]]
+name = "Skeleton"
+
+[[lean_lib]]
+name = "Small"
+
+[[lean_lib]]
+name = "Solution"
+
+[[lean_lib]]
+name = "Spec"
+
+[[lean_lib]]
+name = "Tiny"
+
+[[lean_lib]]
+name = "Upstream"
+
+[[lean_lib]]
+name = "Weight"

@@ -1,0 +1,23 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "Reversal.L5.Verified.simulation",
+    "Reversal.L5.Verified.prime_value",
+    "Reversal.L5.Verified.optimal_lengths",
+    "Reversal.L5.Verified.odd_tables",
+    "Reversal.L5.Verified.one_state",
+    "Reversal.L5.Verified.two_states",
+    "Reversal.L5.Verified.three_states",
+    "Reversal.L5.Verified.four_states",
+    "Reversal.L5.Verified.four_exclusion",
+    "Reversal.L5.Verified.composite_value",
+    "Reversal.L5.Verified.exact_four",
+    "Reversal.L5.Verified.all_positive"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

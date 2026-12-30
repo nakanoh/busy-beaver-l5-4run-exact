@@ -1,0 +1,116 @@
+version: "v0.4"
+project:
+  name: busy-beaver-l5-4run-exact
+  title: Exact four-run shift counts for binary machines
+  authors: ["Hirofumi Nakano"]
+  responsible_maintainers: ["Hirofumi Nakano"]
+  repository: https://github.com/nakanoh/busy-beaver-l5-4run-exact
+  license: Apache-2.0
+  description: >
+    SELF-CONTAINED / EXPLICIT. Exact four-run maximum for every positive
+    state count, with a classification of optimal run lengths for primes at least five.
+
+repository:
+  role: substantive-development
+  url: https://github.com/nakanoh/busy-beaver-l5-4run-exact
+  branch: main
+sources:
+  - title: Busy Beaver
+    repository: https://github.com/google-deepmind/formal-conjectures
+    commit: d3dbc6f0a6e87ee69238d653b045db30ca5a6c63
+    path: FormalConjectures/Wikipedia/BusyBeaver.lean
+    blob: 397ce06a3c7b0fcf182a49f40708cc1823803c3d
+    sha256: 11958dde77a4ac7e56d0623c6dd17644a31fef28c618baa1ef43ab8737382ad9
+    url: https://github.com/google-deepmind/formal-conjectures/blob/d3dbc6f0a6e87ee69238d653b045db30ca5a6c63/FormalConjectures/Wikipedia/BusyBeaver.lean
+    declaration: BusyBeaver.BB
+    type: other
+    location: https://github.com/google-deepmind/formal-conjectures/blob/d3dbc6f0a6e87ee69238d653b045db30ca5a6c63/FormalConjectures/Wikipedia/BusyBeaver.lean
+    relationship: background
+  - title: Turing machines, Busy Beaver version
+    repository: https://github.com/google-deepmind/formal-conjectures
+    commit: d3dbc6f0a6e87ee69238d653b045db30ca5a6c63
+    path: FormalConjecturesForMathlib/Computability/TuringMachine/BusyBeavers.lean
+    blob: 5dba204a9e4aea5c064f665855a125e35e864e10
+    sha256: 7685f076f2eea227eeb6f182c1fdc28f6736f9b11c64b655244c1e1432f90d8c
+    url: https://github.com/google-deepmind/formal-conjectures/blob/d3dbc6f0a6e87ee69238d653b045db30ca5a6c63/FormalConjecturesForMathlib/Computability/TuringMachine/BusyBeavers.lean
+    declaration: Turing.BusyBeaver.Machine.haltingNumber
+    type: other
+    location: https://github.com/google-deepmind/formal-conjectures/blob/d3dbc6f0a6e87ee69238d653b045db30ca5a6c63/FormalConjecturesForMathlib/Computability/TuringMachine/BusyBeavers.lean
+    relationship: background
+  - title: L4 reversal bounds
+    repository: https://github.com/nakanoh/busy-beaver-l4-reversal-bounds
+    commit: 4f5d0ba54a83c2ca461a6c09865b8971a052ea25
+    path: Model.lean
+    relationship: reuses checked definitions and proofs
+  - title: L5-Breakthrough-02
+    archive: FC-scout-l5-busybeaver-4run-exact-20261230.zip
+    sha256: fdbbdcc531706370ad30446fdd42a9119abe347b4361eaa0793cd7962bbde6c7
+    path: proof.md
+    proof_sha256: 2ac69d4c522db9145fa48a6e190c086f98208c4dc2936d5e38db45f39cfc5050
+    relationship: formalizes
+formalization:
+  language: Lean 4
+  toolchain: leanprover/lean4:v4.36.0
+  mathlib: v4.36.0
+  challenge: Challenge.lean
+  solution: Solution.lean
+  comparator: comparator.json
+  explicit_constants: true
+  permitted_axioms: [propext, Quot.sound, Classical.choice]
+  proves_upstream_conjecture: false
+  unconditional_results:
+    - Reversal.L5.Verified.simulation
+    - Reversal.L5.Verified.prime_value
+    - Reversal.L5.Verified.optimal_lengths
+    - Reversal.L5.Verified.odd_tables
+    - Reversal.L5.Verified.one_state
+    - Reversal.L5.Verified.two_states
+    - Reversal.L5.Verified.three_states
+    - Reversal.L5.Verified.four_states
+    - Reversal.L5.Verified.four_exclusion
+    - Reversal.L5.Verified.composite_value
+    - Reversal.L5.Verified.exact_four
+    - Reversal.L5.Verified.all_positive
+classification:
+  arxiv: ["cs.LO", "cs.CC"]
+  msc2020: ["03D10", "68Q05"]
+status:
+  scope: SELF-CONTAINED / EXPLICIT. Reversal-bounded machines only.
+  axioms: [propext, Quot.sound, Classical.choice]
+  main_results:
+    - declaration: Reversal.L5.Verified.simulation
+      file: Solution.lean
+      comparator_config: comparator.json
+    - declaration: Reversal.L5.Verified.prime_value
+      file: Solution.lean
+      comparator_config: comparator.json
+    - declaration: Reversal.L5.Verified.optimal_lengths
+      file: Solution.lean
+      comparator_config: comparator.json
+    - declaration: Reversal.L5.Verified.odd_tables
+      file: Solution.lean
+      comparator_config: comparator.json
+    - declaration: Reversal.L5.Verified.one_state
+      file: Solution.lean
+      comparator_config: comparator.json
+    - declaration: Reversal.L5.Verified.two_states
+      file: Solution.lean
+      comparator_config: comparator.json
+    - declaration: Reversal.L5.Verified.three_states
+      file: Solution.lean
+      comparator_config: comparator.json
+    - declaration: Reversal.L5.Verified.four_states
+      file: Solution.lean
+      comparator_config: comparator.json
+    - declaration: Reversal.L5.Verified.four_exclusion
+      file: Solution.lean
+      comparator_config: comparator.json
+    - declaration: Reversal.L5.Verified.composite_value
+      file: Solution.lean
+      comparator_config: comparator.json
+    - declaration: Reversal.L5.Verified.exact_four
+      file: Solution.lean
+      comparator_config: comparator.json
+    - declaration: Reversal.L5.Verified.all_positive
+      file: Solution.lean
+      comparator_config: comparator.json
