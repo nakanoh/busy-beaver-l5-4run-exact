@@ -41,7 +41,8 @@ sources:
     repository: https://github.com/nakanoh/busy-beaver-l4-reversal-bounds
     commit: 4f5d0ba54a83c2ca461a6c09865b8971a052ea25
     path: Model.lean
-    relationship: reuses checked definitions and proofs
+    relationship: adapts
+    note: reuses checked definitions and proofs
   - title: L5-Breakthrough-02
     archive: FC-scout-l5-busybeaver-4run-exact-20261230.zip
     sha256: fdbbdcc531706370ad30446fdd42a9119abe347b4361eaa0793cd7962bbde6c7
